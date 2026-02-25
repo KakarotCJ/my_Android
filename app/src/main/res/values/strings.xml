@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="background_image_desc">Background image with a blue gradient</string>
+    <string name="logo_pill">💊</string>
+    <string name="med_reminder_banner">Med Reminder</string>
+    <string name="app_description">Your precision health companion</string>
+    <string name="percentage_adherence">98%</string>
+    <string name="adherence_label">Adherence</string>
+    <string name="monitoring_time">24/7</string>
+    <string name="monitoring_label">Monitoring</string>
+    <string name="ai_powered_label">AI</string>
+    <string name="powered_label">Powered</string>
+    <string name="email_address_label">EMAIL ADDRESS</string>
+    <string name="email_address_hint">Email Address</string>
+    <string name="password_label">PASSWORD</string>
+    <string name="password_hint">Password</string>
+    <string name="forgot_password">Forget Password?</string>
+    <string name="sign_in_button">Sign In →</string>
+    <string name="no_account_prompt">No account?</string>
+    <string name="create_one_prompt">Create one</string>
+    <string name="or_divider">OR</string>
+<!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
